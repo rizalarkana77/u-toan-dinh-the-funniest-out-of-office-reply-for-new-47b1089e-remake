@@ -1,8 +1,8 @@
 # Re-dated to January 2nd
 
-![make.fun](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)
-![rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/rizalarkana77/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e-remake/rank.svg)
-![reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/rizalarkana77/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e-remake/reward.svg)
+[![make.fun · u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
+[![rank](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/rizalarkana77/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e-remake/rank.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
+[![reward](https://make.fun/badge/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e/rizalarkana77/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e-remake/reward.svg)](https://make.fun/bounty/u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e?utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e)
 
 An entry for the make.fun competition "The Funniest Out-of-Office
 Reply for New Year's Day": one program that writes one short text,
